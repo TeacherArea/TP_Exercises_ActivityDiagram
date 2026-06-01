@@ -74,7 +74,7 @@ namespace TP_Exercises_ActivityDiagram
         }
         private static void Six_BinarySearch()
         {
-            Console.WriteLine("\n6. En sökalgoritm, som tar en lista på 20 nummer och letar efter ett önskat nummer i den.");
+            Console.WriteLine("\n6. En sökalgoritm, som tar en lista på 10 nummer och letar efter ett önskat nummer i den.");
             Console.Write("Skriv in ett heltal för att söka efter i listan: ");
 
             if (int.TryParse(Console.ReadLine(), out int SearchedNumber))
